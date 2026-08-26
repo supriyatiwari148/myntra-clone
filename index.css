@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+header{
+    display: flex;
+    background-color: aliceblue;
+    height: 80px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgb(231, 227, 230);
+
+}
+.myntra_home{
+    width: 53px;
+    height: 36px;
+}
+.logo_container{
+    margin-left:4%
+}
+.action_bar{
+    margin-right:4%
+}
+.nav_bar{
+    display: flex;
+    justify-content: space-around;
+    min-width: 500px
+}
+.nav_bar a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 20px;
+    text-transform: uppercase;
+    padding:30px 0;
+    border-bottom: 2px solid transparent;
+
+}
+.nav_bar a:hover{
+
+    border-bottom: 2px solid rgb(23, 138, 209);
+    color: rgb(23, 138, 209);
+}
+.nav_bar a sup{
+    color: red;
+    font-size: 10px;
+}
+.search_bar{
+    height: 40px;
+    display: flex;
+    align-items: center;
+    min-width:400px;
+    width:30%;
+    background-color: rgb(231, 227, 230);
+    border-radius: 4px;
+}
+.search_input{
+   color: rgb(23, 138, 209);
+    background-color: white;
+    flex-grow: 1;
+    height:40px;
+    border:0;
+    border-radius: 0px 4px 4px 0px;
+    
+}
+.search_icon{
+    box-sizing: border-box;
+    height: 20px;
+    padding: 10px;
+    background-color: rgb(149, 155, 158);
+    color: rgb(187, 197, 203);
+    font-weight: 600;
+    border-radius: 4px 0px 0px 4px;
+}
+.action_bar{
+    display: flex; 
+    justify-content: space-between;
+}
+.action-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.banner_container{
+    margin: 20px 4%;
+    
+}
+.banner_image{
+    width: 100%;
+    height: 400px;
+}
+.category_heading{
+    text-transform: uppercase;
+    color: rgb(23, 138, 209);
+    font-size: 1.8em;
+    letter-spacing: .15em;
+    margin: 5px 0 10px 30px;
+    font-weight: 600;
+}
+.category_item{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 10px 4%;
+    justify-content: space-between;
+}
+.sale_item{
+    width: 247px;  
+}
+.footer_container{
+    padding: 20px 0px 40px 0px;
+    background-color: rgb(231, 227, 230);
+    display: flex;
+    justify-content: space-evenly;
+}
+.footer_column{
+    color: rgb(23, 138, 209);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+.footer_column{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footer_column a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    padding-bottom: 5px;
+}
+.copyright{
+    padding:15px;
+    font-size: 14px;
+    color: rgb(23, 138, 209);
+}

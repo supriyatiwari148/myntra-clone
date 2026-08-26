@@ -1,0 +1,10 @@
+# Myntra Clone - Dependencies
+#
+# This is a static HTML/CSS frontend project.
+# No Python, Node.js, or third-party package installation is required.
+#
+# External resource used:
+# Google Material Symbols
+# https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined
+#
+# Run the project by opening index.html in a web browser.

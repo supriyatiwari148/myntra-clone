@@ -1,0 +1,38 @@
+# ================================
+# Myntra Clone - Git Ignore
+# ================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Windows temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Temporary/editor files
+*.swp
+*.swo
+*~
+
+# Build/output directories (if added later)
+dist/
+build/
+out/
+
+# Dependency directories (if added later)
+node_modules/
+
+# Environment files (if backend/API integration is added later)
+.env
+.env.*
+!.env.example
+
